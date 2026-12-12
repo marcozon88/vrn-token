@@ -1,0 +1,14 @@
+{
+  "name": "VRN Token",
+  "symbol": "VRN",
+  "description": "VRN is a digital token issued on the Solana blockchain.",
+  "image": "URL_PUBBLICO_DEL_LOGO",
+  "properties": {
+    "files": [
+      {
+        "uri": "URL_PUBBLICO_DEL_LOGO",
+        "type": "image/png"
+      }
+    ]
+  }
+}
